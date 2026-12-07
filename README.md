@@ -3,7 +3,7 @@ Xmail is a program that extracts email addresses from any file passed to it as a
 
 ## HOW TO USE IT
 
-You only need a text file and pass it as an argument to the program.
+You only need a file and pass it as an argument to the program.
 
 **Example:**
 
